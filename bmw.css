@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap");
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    scroll-padding: 1rem;
+    scroll-behavior: smooth;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+:root{
+    --main-color: #d90429;
+    --text-color:#020102;
+    --bg-color:#fff;
+}
+img{
+    width:100%;
+}
+
+
+
+
+.header {
+    background-image: url(images/BMW\ logo.jpg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        height: 100%;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        padding: 40px;
+        padding-top: 20px;
+        margin-top: 20px; 
+     }
+     .BMW {
+        color: aliceblue;
+        padding-top: 200px;
+        margin-top: 20px;
+        text-align: center;
+        height: 300px;
+      } 
+      
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .footer{
+        background: var(--text-color);
+        color: #fff;
+        border-top: 2px solid var(--main-color);
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+    .footer {
+        background-color: #000000;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+        width: 100%;
+    }
+    
+    
+    .footer a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 10px;
+        font-size: 24px;
+    }
+    
+    
+    .footer .avenue {
+        color: #FF0000; 
+    }
+    
+    
+    .footer a:hover {
+        color: var(--main-color); 
+    }
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin: 20px;
+    }
+    
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin: 20px;
+    }
+    
+    
+    .box {
+        width: calc(33.33% - 20px); 
+        margin-bottom: 20px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        text-align: center;
+    }
+    
+    
+    .box img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+   
+    .button-container {
+        margin-top: 10px;
+    }
+    
+   
+    .buy-button {
+        background-color:var(--main-color);
+        color: #fff;
+        border: none;
+        padding: 5px 10px;
+        margin-right: 5px;
+        cursor: pointer;
+    }
+    
+
+    .details-button {
+        background-color: #000000;
+        color: #fff;
+        border: none;
+        padding: 5px 10px;
+        margin-left: 5px;
+        cursor: pointer;
+    }    
+
+    label {
+        font-weight: bold;
+        margin-bottom: 5px;
+        display: block;
+    }
+    
+    
+    select {
+        width: 100%;
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+    
+   
+    option {
+        font-size: 14px;
+        padding: 5px;
+    }
+    .reviews-container {
+        background-color: #f9f9f9;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 80%; 
+        margin: 0 auto; 
+        margin-bottom: 20px; 
+    }
+    
+    
+    .review {
+        background-color: #fff;
+        padding: 15px;
+        border-radius: 5px;
+        margin: 15px 0;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+    
+    .review-header {
+        display: flex;
+        align-items: center;
+    }
+    
+    .user-avatar img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+    
+    .user-info h4 {
+        margin: 0;
+        font-size: 18px;
+        color: #333;
+    }
+    
+    .star-rating {
+        font-size: 20px;
+        color: #f1c40f; 
+        margin-left: 10px;
+    }
+    
+    .review-text {
+        margin-top: 10px;
+        color: #555;
+    }

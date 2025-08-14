@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reg.css">
+    <title>Registration</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Auto<span>Avenue</span></h1>
+        <form action="reg.php" method="post"  name="p1" onsubmit="return validateForm()">
+            <fieldset>
+    
+                <label for="name">Enter Your Name&nbsp;/&nbsp;Choose Your Username:</label>
+                <input type="text" id="name" name="name" required="">
+    
+                <label for="email">Enter Your Email: <input id="email" type="email" name="email" required /></label>
+                <label for="new-password">Create a New Password:
+                    <input id="new-password" type="text" name="new-password" required />
+            
+    
+                <p>[Password must be an integer with a length between 4 and 10 digits]</p>
+                <label for="confirm_password">Confirm Password:</label>
+                <input type="text" id="confirm_password" name="confirm_password" required="">
+    
+                <label for="terms-and-conditions"><input id="terms-and-conditions" type="checkbox" required name="terms-and-conditions" class="inline" /> I accept the <a href="#">terms and conditions*</a></label>
+                
+             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Already have an account?
+                <a href="login.html">Login</a>
+              
+               
+            </fieldset>
+    
+            <input type="submit" value="Submit" />
+              
+            
+            
+        </form>
+    
+
+    </div>
+
+    <script>
+        function validateForm() {
+            var name = document.forms["p1"]["name"].value;
+            var email = document.forms["p1"]["email"].value;
+            var password = document.forms["p1"]["new-password"].value;  // Corrected field name
+            var confirm_password = document.forms["p1"]["confirm_password"].value;
+    
+            // Perform validation checks here
+    
+            if (name === "" || password === "" || confirm_password === "") {
+                alert("All fields must be filled out");
+                return false;
+            }
+    
+            if (password !== confirm_password) {
+                alert("Passwords do not match");
+                return false;
+            }
+    
+            if (name === "") {
+                alert("Please enter the name");
+                return false;
+            }
+    
+            if (email === "") {
+                alert("Please enter the email id");
+                return false;
+            }
+    
+            // Validate password as integer with length between 4 and 10 digits
+            if (!/^\d{4,10}$/.test(password)) {
+                alert("Password must be an integer with a length between 4 and 10 digits");
+                return false;
+            }
+    
+            // Add more validation checks as needed
+    
+            // If all validations pass, allow form submission
+            return true;
+        }
+    </script>
+    
+</body>
+</html>
+
+

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="payment form.css">
+    <title>Payment Form</title>
+</head>
+<body>
+    <h1>Auto<span>Avenue</span></h1>
+    <form id="payment-form" action="pay.php" method="post">
+        <label for="card-number">Card Number:</label>
+        <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" required>
+        <br>
+        <label for="card-expiry">Expiration Date:</label>
+        <input type="text" id="card-expiry" name="card-expiry" placeholder="MM/YY" required>
+        <br>
+        <label for="card-cvc">CVV:</label>
+        <input type="text" id="card-cvc" name="card-cvc" placeholder="xxx" required>
+        <br>
+        <button type="button" id="submit-payment">Pay Now</button>
+    </form>
+
+    <div id="payment-response"></div>
+
+    <script src="payment form.js"></script>
+</body>
+</html>
